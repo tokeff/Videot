@@ -1,0 +1,111 @@
+@font-face {
+    font-family: "Oulun Graadi";
+    src: url("fonts/OulunGraadi-Otsikko.woff2") format("woff2");
+    font-display: swap;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+h2, nav a {
+    font-family: "Oulun Graadi", "Barlow", sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Barlow", system-ui, sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.3;
+    color: #222;
+    margin: 0;
+    min-height: 100vh;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    background-color: #E10069;
+    padding: 24px;
+}
+
+main img {
+    height: 40vh;
+    object-fit: cover;
+    border-radius: 8px;
+    align-self: center;
+}
+
+main {
+    margin: 8vh 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    align-self: center;
+    gap: 26px;
+    padding: 1.4vh;
+    background-color: #00DBFF;
+    border-radius: 8px;
+}
+
+footer {
+    width: 100%;
+    background-color: #001E96;
+    padding: 22px;
+    margin-top: auto;
+}
+
+footer p {
+    font-size: 18px;
+    color: rgb(185, 185, 185);
+}
+
+p {
+    margin: 0;
+}
+
+main:has(> img) {
+    flex-direction: row;
+}
+
+h2 {
+    margin: 0;
+}
+
+nav a {
+    font-size: 28px;
+    text-decoration: none;
+    color: #000000;
+}
+
+li {
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+
+nav a:hover {
+    color: #ffffff;
+    font-style: italic;
+    transition: 0.2s;
+}
+
+@media only screen and (max-width: 1200px) {
+    main:has(> img) {
+        flex-direction: column;
+    }
+
+    main {
+        max-width: 600px;
+    }
+
+    main img {
+        width: 100%;
+        height: auto;
+    }
+
+    p {
+        font-size: 18px;
+    }
+}
